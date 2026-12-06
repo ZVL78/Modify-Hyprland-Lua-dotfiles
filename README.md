@@ -159,7 +159,6 @@ Clone this repository to your local machine:
 ```bash
 git clone https://github.com/ZVL78/Modify-Hyprland-Lua-dotfiles.git
 cd Modify-Hyprland-Lua-dotfiles
-cd REPOSITORY
 
 ```
 
@@ -185,7 +184,7 @@ fi
 Create the Hyprland configuration directory and copy hyprland.lua along with the conf folder into `~/.config/hypr/`:
 
 ```bash
-cd "$HOME/REPOSITORY"
+cd "$HOME/Modify-Hyprland-Lua-dotfiles"
 cp -a .config/hypr "$HOME/.config/"
 
 ```
