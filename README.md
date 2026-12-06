@@ -157,7 +157,8 @@ additional adjustments.
 Clone this repository to your local machine:
 
 ```bash
-git clone https://github.com/USERNAME/REPOSITORY.git
+git clone https://github.com/ZVL78/Modify-Hyprland-Lua-dotfiles.git
+cd Modify-Hyprland-Lua-dotfiles
 cd REPOSITORY
 
 ```
@@ -215,7 +216,7 @@ If there is no output, Hyprland does not report a configuration error. Please en
 
 <div align="center">
   <h3>A Little Personal Touch</h3>
-  <img src="asset/gif/Hina2.gif"
+  <img src="asset/gif/Hina_cute.gif"
        width="180"
        alt="Sorasaki Hina GIF 1">
     <img src="asset/gif/Hina.gif"
